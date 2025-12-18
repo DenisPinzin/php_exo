@@ -193,12 +193,17 @@ ___________EXERCICE___________
 <h2>EXERCICE15</h2>
 
 <?php
-    for ($i = 1; $i <=10; $i++) {
-    $number = "";
-        for ($j = 1; $j <=10; $j++) {
+    echo "<table border='1' style='border-collapse: collapse;'>";
+    for ($i = 1; $i <=9; $i++) {
+        $number = "";
+        echo "<tr>";
+        for ($j = 1; $j <=9; $j++) {
             $number = $i*$j;
+            echo "<td>";
             print_r($number); 
+            echo "</td>";
         }
-      echo "<br>";
-}
+        echo "<tr>";
+    }
+    echo "</table>";
 ?>
