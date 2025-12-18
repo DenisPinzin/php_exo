@@ -153,7 +153,7 @@ ___________EXERCICE___________
         'prenom' => 'Lara',
         'metier' => 'Archéologue'
     ];
-    echo 'C\'est un plaisir de vous voir '. $identitePersonne['prenom'] . ' ' . $identitePersonne['nom'] .'!('.$identitePersonne['metier'].')';
+    echo '<h1>C\'est un plaisir de vous voir '. $identitePersonne['prenom'] . ' ' . $identitePersonne['nom'] .'!('.$identitePersonne['metier'].')</h1>';
 ?>
 
 <h2>EXERCICE12</h2>
@@ -196,14 +196,14 @@ ___________EXERCICE___________
     echo "<table border='1' style='border-collapse: collapse;'>";
     for ($i = 1; $i <=9; $i++) {
         $number = "";
-        echo "<tr>";
+        echo '<tr>';
         for ($j = 1; $j <=9; $j++) {
             $number = $i*$j;
-            echo "<td>";
+            echo '<td>';
             print_r($number); 
-            echo "</td>";
+            echo '</td>';
         }
-        echo "<tr>";
+        echo '<tr>';
     }
-    echo "</table>";
+    echo '</table>';
 ?>
